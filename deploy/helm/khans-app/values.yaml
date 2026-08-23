@@ -1,0 +1,14 @@
+replicaCount: 1
+
+image:
+  repository: acrkhansrestaurant.azurecr.io/khans-app
+  tag: "v1"
+  pullPolicy: IfNotPresent
+
+service:
+  port: 80
+  targetPort: 8080
+
+serviceAccount:
+  name: khans-app-sa
+  workloadIdentityClientId: "ffee91b9-325a-4873-8dcb-9fa5630908c0"
