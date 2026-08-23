@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Khan's Restaurant — Mughlai &amp; Grillhouse</title>
+<meta name="description" content="Khan's Restaurant — slow-cooked karahis, tandoor kebabs and biryani, made the way our family has made them for three generations." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="header-inner">
+    <a href="#top" class="logo">Khan's<span>.</span></a>
+
+    <nav class="nav" id="nav">
+      <a href="#story">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#experience">The Tandoor</a>
+      <a href="#voices">Voices</a>
+      <a href="#reserve" class="nav-cta">Reserve a Table</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Est. 1978 &middot; Lahore-style, cooked to order</p>
+    <h1 class="hero-title">Three generations.<br>One tandoor.<br><span class="accent">Zero shortcuts.</span></h1>
+    <p class="hero-sub">Every karahi at Khan's still starts the way my grandfather started his: whole spices, cracked by hand, bloomed in ghee before anything else touches the pan.</p>
+    <div class="hero-actions">
+      <a href="#menu" class="btn btn-primary">See the Menu</a>
+      <a href="#reserve" class="btn btn-ghost">Reserve a Table</a>
+    </div>
+  </div>
+  <div class="hero-mark" aria-hidden="true">
+    <div class="steam s1"></div>
+    <div class="steam s2"></div>
+    <div class="steam s3"></div>
+    <div class="pot"></div>
+  </div>
+</section>
+
+<!-- spice trail signature element -->
+<svg class="spice-trail" id="spiceTrail" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+  <path id="trailPath" d="M -50,40 C 200,180 400,10 650,110 C 900,210 1050,20 1250,90 C 1350,120 1400,60 1500,80" />
+</svg>
+
+<!-- ============ STORY ============ -->
+<section class="story" id="story">
+  <div class="story-inner">
+    <div class="story-text">
+      <p class="section-eyebrow">01 &mdash; Our Story</p>
+      <h2>A menu built on <em>one</em> recipe box.</h2>
+      <p>In 1978, Abbu opened a six-table room off Ichhra Bazaar with a single steel recipe box and a coal tandoor he built himself. That box &mdash; stained, dog-eared, half in Urdu &mdash; still sits behind our pass today. We haven't added a dish we can't trace back to it.</p>
+      <p>What changed is the room. What never changed is the ratio of cumin to coriander in the karahi masala, or the eleven hours the nihari spends on the back burner before service.</p>
+      <div class="story-stats">
+        <div><strong>46</strong><span>years, one family</span></div>
+        <div><strong>11 hrs</strong><span>nihari, low &amp; slow</span></div>
+        <div><strong>0</strong><span>shortcuts taken</span></div>
+      </div>
+    </div>
+    <div class="story-visual" aria-hidden="true">
+      <div class="spice-jar jar-1"></div>
+      <div class="spice-jar jar-2"></div>
+      <div class="spice-jar jar-3"></div>
+      <div class="spice-jar jar-4"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="menu" id="menu">
+  <div class="menu-head">
+    <p class="section-eyebrow section-eyebrow--light">02 &mdash; From the Pass</p>
+    <h2>Tonight's board</h2>
+    <p class="menu-sub">A working menu, not a museum &mdash; but these six rarely leave it.</p>
+  </div>
+
+  <div class="menu-grid">
+
+    <article class="menu-card">
+      <div class="menu-card-top">
+        <h3>Karahi Gosht</h3>
+        <span class="price">Rs. 1,850</span>
+      </div>
+      <p>Bone-in mutton, hand-cut tomato, green chili, finished with julienned ginger. Cooked to order in a black iron karahi &mdash; ask for it "extra tez."</p>
+      <span class="tag tag-fire">Spiced</span>
+    </article>
+
+    <article class="menu-card">
+      <div class="menu-card-top">
+        <h3>Tandoori Seekh Kebab</h3>
+        <span class="price">Rs. 950</span>
+      </div>
+      <p>Hand-minced beef, charred over coal, rested in butter. Comes with mint chutney and a squeeze of raw onion &amp; sumac.</p>
+      <span class="tag">Smoked</span>
+    </article>
+
+    <article class="menu-card">
+      <div class="menu-card-top">
+        <h3>Khan's Biryani</h3>
+        <span class="price">Rs. 1,100</span>
+      </div>
+      <p>Dum-cooked in a sealed pot, layered three times, saffron-finished. The recipe our grandmother refused to write down &mdash; we reverse-engineered it over a decade.</p>
+      <span class="tag tag-fire">Signature</span>
+    </article>
+
+    <article class="menu-card">
+      <div class="menu-card-top">
+        <h3>Nihari</h3>
+        <span class="price">Rs. 1,400</span>
+      </div>
+      <p>Slow-braised shank, eleven hours on low heat, bone marrow melted in. Served with julienned ginger, fried onion, and a wedge of lime.</p>
+      <span class="tag">Slow-cooked</span>
+    </article>
+
+    <article class="menu-card">
+      <div class="menu-card-top">
+        <h3>Tandoori Roti &amp; Naan</h3>
+        <span class="price">Rs. 90</span>
+      </div>
+      <p>Baked to order against the tandoor wall, never held. Ask for it "kaghazi" &mdash; paper-thin.</p>
+      <span class="tag">Fresh-baked</span>
+    </article>
+
+    <article class="menu-card">
+      <div class="menu-card-top">
+        <h3>Kheer</h3>
+        <span class="price">Rs. 450</span>
+      </div>
+      <p>Rice pudding, reduced for hours, finished with pistachio and a thread of saffron. Served cold, in the same steel bowls since day one.</p>
+      <span class="tag">House-made</span>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ THE TANDOOR (experience) ============ -->
+<section class="experience" id="experience">
+  <div class="experience-inner">
+    <p class="section-eyebrow">03 &mdash; The Tandoor</p>
+    <h2>The clay hasn't been replaced since 1991.</h2>
+    <div class="experience-grid">
+      <div class="exp-block">
+        <span class="exp-num">480&deg;C</span>
+        <p>Coal-fired, never gas. It changes how the bread blisters &mdash; you can taste the difference in the first bite of naan.</p>
+      </div>
+      <div class="exp-block">
+        <span class="exp-num">4 AM</span>
+        <p>When the tandoor gets lit each morning, hours before the doors open, so it's holding steady heat by service.</p>
+      </div>
+      <div class="exp-block">
+        <span class="exp-num">3rd</span>
+        <p>Generation now running the pass &mdash; Bilal Khan trained under his father the same way his father trained under Abbu.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VOICES ============ -->
+<section class="voices" id="voices">
+  <p class="section-eyebrow">04 &mdash; Voices</p>
+  <h2 class="voices-title">What the regulars say</h2>
+  <div class="voices-track">
+    <blockquote class="voice-card">
+      <p>"I've eaten at every karahi place from Ichhra to Gulberg. Khan's is the only one that still tastes like it did when I was twelve."</p>
+      <cite>&mdash; Ahmed R., regular since 2003</cite>
+    </blockquote>
+    <blockquote class="voice-card">
+      <p>"The nihari alone is worth the drive. Bone marrow's still warm when it hits the table &mdash; that's how you know it hasn't been sitting."</p>
+      <cite>&mdash; Sana K.</cite>
+    </blockquote>
+    <blockquote class="voice-card">
+      <p>"Asked for the biryani 'kam mirch' for my mother and they actually remembered next visit. That's the whole restaurant in one sentence."</p>
+      <cite>&mdash; Imran H.</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ============ RESERVE ============ -->
+<section class="reserve" id="reserve">
+  <div class="reserve-inner">
+    <div class="reserve-text">
+      <p class="section-eyebrow section-eyebrow--light">05 &mdash; Reserve</p>
+      <h2>Book a table</h2>
+      <p>Fridays and Sundays fill fast &mdash; the nihari usually runs out by 3pm on Sundays, so come hungry and come early.</p>
+      <ul class="reserve-info">
+        <li><strong>Hours</strong> Tue&ndash;Sun, 1pm &ndash; 11pm &middot; Closed Mondays</li>
+        <li><strong>Address</strong> 14 Ichhra Bazaar Road, Lahore</li>
+        <li><strong>Phone</strong> +92 42 3555 0198</li>
+      </ul>
+    </div>
+
+    <form class="reserve-form" id="reserveForm">
+      <div class="form-row">
+        <label>Name
+          <input type="text" name="name" required placeholder="Your name" />
+        </label>
+        <label>Phone
+          <input type="tel" name="phone" required placeholder="03xx xxxxxxx" />
+        </label>
+      </div>
+      <div class="form-row">
+        <label>Date
+          <input type="date" name="date" required />
+        </label>
+        <label>Party size
+          <select name="size" required>
+            <option value="">Select</option>
+            <option>2 people</option>
+            <option>3&ndash;4 people</option>
+            <option>5&ndash;8 people</option>
+            <option>9+ (call us)</option>
+          </select>
+        </label>
+      </div>
+      <label>Anything we should know?
+        <textarea name="notes" rows="3" placeholder="Allergies, occasion, spice preference..."></textarea>
+      </label>
+      <button type="submit" class="btn btn-primary btn-block">Request Table</button>
+      <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a href="#top" class="logo logo-footer">Khan's<span>.</span></a>
+    <p>14 Ichhra Bazaar Road, Lahore &middot; +92 42 3555 0198</p>
+    <p class="footer-fine">&copy; <span id="year"></span> Khan's Restaurant. Recipe box not for sale.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
