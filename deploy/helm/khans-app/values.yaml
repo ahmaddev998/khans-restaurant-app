@@ -9,7 +9,7 @@ blue:
   tag: "v1"
 
 green:
-  tag: "v1"
+  tag: "1"
 
 service:
   port: 80
