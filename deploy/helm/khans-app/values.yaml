@@ -2,8 +2,14 @@ replicaCount: 1
 
 image:
   repository: acrkhansrestaurant.azurecr.io/khans-app
+
+activeSlot: blue
+
+blue:
   tag: "v1"
-  pullPolicy: IfNotPresent
+
+green:
+  tag: "v1"
 
 service:
   port: 80

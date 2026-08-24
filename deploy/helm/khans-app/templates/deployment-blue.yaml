@@ -1,22 +1,23 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: khans-app
+  name: khans-app-blue
 spec:
   replicas: {{ .Values.replicaCount }}
   selector:
     matchLabels:
       app: khans-app
+      slot: blue
   template:
     metadata:
       labels:
         app: khans-app
+        slot: blue
         azure.workload.identity/use: "true"
     spec:
       serviceAccountName: {{ .Values.serviceAccount.name }}
       containers:
         - name: khans-app
-          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
-          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          image: "{{ .Values.image.repository }}:{{ .Values.blue.tag }}"
           ports:
             - containerPort: {{ .Values.service.targetPort }}

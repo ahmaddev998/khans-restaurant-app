@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: khans-app-green
+spec:
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels:
+      app: khans-app
+      slot: green
+  template:
+    metadata:
+      labels:
+        app: khans-app
+        slot: green
+        azure.workload.identity/use: "true"
+    spec:
+      serviceAccountName: {{ .Values.serviceAccount.name }}
+      containers:
+        - name: khans-app
+          image: "{{ .Values.image.repository }}:{{ .Values.green.tag }}"
+          ports:
+            - containerPort: {{ .Values.service.targetPort }}
